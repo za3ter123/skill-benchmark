@@ -1,0 +1,351 @@
+[
+  {
+    "name": "design-master",
+    "checks": [
+      {
+        "id": "frontmatter_valid",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "name_present",
+        "status": "PASS",
+        "note": "design-master"
+      },
+      {
+        "id": "name_matches_dir",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "description_real",
+        "status": "PASS",
+        "note": "365 chars"
+      },
+      {
+        "id": "has_triggers",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "size_ok",
+        "status": "PASS",
+        "note": "370 lines (cap 800)"
+      },
+      {
+        "id": "has_body",
+        "status": "PASS",
+        "note": "22289 body chars"
+      },
+      {
+        "id": "risk_declared",
+        "status": "PASS",
+        "note": "safe"
+      },
+      {
+        "id": "no_slop_emoji",
+        "status": "PASS",
+        "note": ""
+      }
+    ],
+    "links": [],
+    "lines": 370,
+    "pass": 9,
+    "warn": 0,
+    "fail": 0,
+    "score": 100,
+    "verdict": "PASS"
+  },
+  {
+    "name": "seo-master",
+    "checks": [
+      {
+        "id": "frontmatter_valid",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "name_present",
+        "status": "PASS",
+        "note": "seo-master"
+      },
+      {
+        "id": "name_matches_dir",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "description_real",
+        "status": "PASS",
+        "note": "470 chars"
+      },
+      {
+        "id": "has_triggers",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "size_ok",
+        "status": "PASS",
+        "note": "325 lines (cap 800)"
+      },
+      {
+        "id": "has_body",
+        "status": "PASS",
+        "note": "25181 body chars"
+      },
+      {
+        "id": "risk_declared",
+        "status": "PASS",
+        "note": "safe"
+      },
+      {
+        "id": "no_slop_emoji",
+        "status": "PASS",
+        "note": ""
+      }
+    ],
+    "links": [],
+    "lines": 325,
+    "pass": 9,
+    "warn": 0,
+    "fail": 0,
+    "score": 100,
+    "verdict": "PASS"
+  },
+  {
+    "name": "loop-engineering",
+    "checks": [
+      {
+        "id": "frontmatter_valid",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "name_present",
+        "status": "PASS",
+        "note": "loop-engineering"
+      },
+      {
+        "id": "name_matches_dir",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "description_real",
+        "status": "PASS",
+        "note": "414 chars"
+      },
+      {
+        "id": "has_triggers",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "size_ok",
+        "status": "PASS",
+        "note": "56 lines (cap 800)"
+      },
+      {
+        "id": "has_body",
+        "status": "PASS",
+        "note": "3834 body chars"
+      },
+      {
+        "id": "risk_declared",
+        "status": "PASS",
+        "note": "safe"
+      },
+      {
+        "id": "no_slop_emoji",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "wikilinks_resolve",
+        "status": "WARN",
+        "note": "unresolved within skill set: jarvis-standing-goal (may be memories)"
+      }
+    ],
+    "links": [
+      "jarvis-standing-goal"
+    ],
+    "lines": 56,
+    "pass": 9,
+    "warn": 1,
+    "fail": 0,
+    "score": 95,
+    "verdict": "PASS-WITH-WARNINGS"
+  },
+  {
+    "name": "reverse-engineer",
+    "checks": [
+      {
+        "id": "frontmatter_valid",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "name_present",
+        "status": "PASS",
+        "note": "reverse-engineer"
+      },
+      {
+        "id": "name_matches_dir",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "description_real",
+        "status": "PASS",
+        "note": "1005 chars"
+      },
+      {
+        "id": "has_triggers",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "size_ok",
+        "status": "PASS",
+        "note": "537 lines (cap 800)"
+      },
+      {
+        "id": "has_body",
+        "status": "PASS",
+        "note": "30052 body chars"
+      },
+      {
+        "id": "risk_declared",
+        "status": "PASS",
+        "note": "caution"
+      },
+      {
+        "id": "no_slop_emoji",
+        "status": "PASS",
+        "note": ""
+      }
+    ],
+    "links": [],
+    "lines": 537,
+    "pass": 9,
+    "warn": 0,
+    "fail": 0,
+    "score": 100,
+    "verdict": "PASS"
+  },
+  {
+    "name": "skill-composer",
+    "checks": [
+      {
+        "id": "frontmatter_valid",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "name_present",
+        "status": "PASS",
+        "note": "skill-composer"
+      },
+      {
+        "id": "name_matches_dir",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "description_real",
+        "status": "PASS",
+        "note": "656 chars"
+      },
+      {
+        "id": "has_triggers",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "size_ok",
+        "status": "PASS",
+        "note": "169 lines (cap 800)"
+      },
+      {
+        "id": "has_body",
+        "status": "PASS",
+        "note": "8434 body chars"
+      },
+      {
+        "id": "risk_declared",
+        "status": "PASS",
+        "note": "safe"
+      },
+      {
+        "id": "no_slop_emoji",
+        "status": "PASS",
+        "note": ""
+      }
+    ],
+    "links": [],
+    "lines": 169,
+    "pass": 9,
+    "warn": 0,
+    "fail": 0,
+    "score": 100,
+    "verdict": "PASS"
+  },
+  {
+    "name": "grunt",
+    "checks": [
+      {
+        "id": "frontmatter_valid",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "name_present",
+        "status": "PASS",
+        "note": "grunt"
+      },
+      {
+        "id": "name_matches_dir",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "description_real",
+        "status": "PASS",
+        "note": "536 chars"
+      },
+      {
+        "id": "has_triggers",
+        "status": "PASS",
+        "note": ""
+      },
+      {
+        "id": "size_ok",
+        "status": "PASS",
+        "note": "128 lines (cap 800)"
+      },
+      {
+        "id": "has_body",
+        "status": "PASS",
+        "note": "5469 body chars"
+      },
+      {
+        "id": "risk_declared",
+        "status": "PASS",
+        "note": "safe"
+      },
+      {
+        "id": "no_slop_emoji",
+        "status": "PASS",
+        "note": ""
+      }
+    ],
+    "links": [],
+    "lines": 128,
+    "pass": 9,
+    "warn": 0,
+    "fail": 0,
+    "score": 100,
+    "verdict": "PASS"
+  }
+]
